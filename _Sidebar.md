@@ -3,7 +3,7 @@
 * [:pencil2: Concepting & General thoughts](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Concept)
 * [:page_facing_up: Job stories](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Job-Stories)
 * [:dart: Requirements list](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Requirements)
-* [:scroll: UI design](https://github.com/Michelwas97/Block-Tech-Michel/wiki/UI-design)
+* [:scroll: UI design](https://github.com/Michelwas97/Restaurant-picker/wiki/UI-design)
 ## Configuration
 * [:chart_with_upwards_trend: Git Strategy ](https://github.com/Michelwas97/Restaurant-picker/wiki/Git)
 * [:bookmark_tabs: Text-editor](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Text-editor)
