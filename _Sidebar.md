@@ -1,7 +1,7 @@
 # Project Tech
 ## Team setup
 * [:pencil2: Concepting & General thoughts](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Concept)
-* [:page_facing_up: Job stories](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Job-Stories)
+* [:page_facing_up: Job stories](https://github.com/Michelwas97/Restaurant-picker/wiki/Jobstories)
 * [:dart: Requirements list](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Requirements)
 * [:scroll: UI design](https://github.com/Michelwas97/Restaurant-picker/wiki/UI-design)
 ## Configuration
