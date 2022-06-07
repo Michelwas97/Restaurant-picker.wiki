@@ -6,7 +6,7 @@
 * [:scroll: UI sketches](https://github.com/Michelwas97/Block-Tech-Michel/wiki/UI-sketches)
 * [:vibration_mode: Benchmarkcreations](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Benchmarkcreations)
 ## Configuration
-* [:chart_with_upwards_trend: Git Strategy ](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Git)
+* [:chart_with_upwards_trend: Git Strategy ](https://github.com/Michelwas97/Restaurant-picker/wiki/Git)
 * [:bookmark_tabs: Text-editor](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Text-editor)
 * [:computer: Command line](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Command-line)
 * [:wrench: Linters & Formatters](https://github.com/Michelwas97/Block-Tech-Michel/wiki/Linters-&-Formatters)
