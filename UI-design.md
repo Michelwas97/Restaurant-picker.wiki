@@ -1,0 +1,2 @@
+# First sketches
+As a team we chose the most aesthetic looking application to build from there. After choosing the application which looked the best we made screenshots in order to use the screens as reference on how the application should look.
