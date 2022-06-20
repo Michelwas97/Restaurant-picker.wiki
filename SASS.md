@@ -136,3 +136,17 @@ input[type="button"],
 }
 ```
 
+### Variables
+Sass variables are straightforward: you assign a value to a name that begins with `$` and then refer to that name rather than the value itself. Despite their simplicity, they are one of the most useful tools Sass provides. Variables allow you to reduce duplication, perform sophisticated math, configure libraries, and accomplish a variety of other things. 
+
+```SCSS
+$primary_clr: hsl(22, 98%, 50%);
+$radius_md: 0.5rem;
+
+button {
+  border-radius: $radius_md;
+  background-color: $primary_clr;
+}
+```
+
+
