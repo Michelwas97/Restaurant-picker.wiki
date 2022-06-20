@@ -98,7 +98,9 @@ sass --watch practice.scss practice.css
 ## Our project
 ### Nesting
 ![](https://puzzleweb.ru/en/images/css/1_1.png)
+
 _I will be using CSS terminology to explain what is going on in the example below. _
+
 Nesting is one of the greatest features provided by SASS. In the example below, you can see that we setup the styling and behavior of our buttons in one single rule. But after the last declaration you can see that something strange is happening. We didn't close our declarion block, but we started a new rule by using the `&` sign to select a couple of pseudo elements `&:not(.secondary)` and `&:hover:not(.secondary)`
 
 We start our declaration block by writing the code necessary to style the button. And in the same rule we declared the hover state and made an exception for secondary buttons. 
