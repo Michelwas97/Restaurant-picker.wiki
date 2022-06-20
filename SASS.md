@@ -73,3 +73,13 @@ Using `-g` in your command will install sass as a global package, allowing you t
 
 To check if the installation has been successful, just type `sass --version` in the command line. If Sass has been installed successfully, this command will display the current version of Sass on your machine.
 
+## Compiling SASS
+Because our browser only understands conventional CSS, we can't use Sass code and files directly in our web application. Preprocessing or compiling is needed first. 
+
+1. If the installation is done correctly, you can create a simple text file that ends with (.scss). Example stylesheet.scss
+2. Type some code in this text file using the syntax mentioned above.
+3. Now let's turns this into conventional CSS. To do this you simply need to type the following command.
+
+```terminal
+sass stylesheet.scss stylesheet.css
+```
