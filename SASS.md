@@ -1,7 +1,8 @@
 # Sass
 Sass makes CSS a bit more _"programmable"_. Sass is a CSS extension that adds nested rules, variables, mixins, selector inheritance, and other features. The command line tool or a plugin for your build system is used to convert it to well-formatted, standard CSS. 
 
-## SCSS vs. SASS: what are the differences?
+## SCSS vs. SASS
 While researching SASS I found that these words are being used interchangeably. After researching I discovered that they mean the same thing.. but not really. SASS can be used in not one, but two different syntaxes: 
 
 One is the original form, which is known as "indented syntax" or simply "SASS" for short. However, there is a new form that is more tightly geared to CSS standards and is known as sassy CSS (SCSS) – hence, SASS-style CSS. SCSS is the official syntax of SASS version 3. The most notable distinction is the use of parentheses and semicolons. 
+
