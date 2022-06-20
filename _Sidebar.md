@@ -14,6 +14,7 @@
 * [:floppy_disk: Database](https://github.com/Michelwas97/Restaurant-picker/wiki/Database)
 ## Client side
 * [:bike: Progressive enhancement](https://github.com/Michelwas97/Restaurant-picker/wiki/progressive-enhancement)
+* [SASS] (https://github.com/Michelwas97/Restaurant-picker/wiki/SASS)
 * [Api's](https://github.com/Michelwas97/Restaurant-picker/wiki/API)
 ## Meta
 * [:receipt: Resources](https://github.com/Michelwas97/Restaurant-picker/wiki/Resources)
