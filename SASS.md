@@ -148,5 +148,47 @@ button {
   background-color: $primary_clr;
 }
 ```
+This not a totally new concept to me, as I'm already familiar with CSS Variables. Which brings me to the disappointing part. All the SCSS variables I declared are used as regular values in the CSS after compiling. It would be slightly better if these could convert to CSS variables after compiling. 
+
+### @mixin and @include
+
+Mixins allow you to specify styles that may be reused across your CSS. Mixins are defined using the `@mixin` at-rule followed by the name of the mixin, `@mixin <name>`. A mixing is simply a declaration block that can be used over and over in other declaration blocks, alongside other declarations. In our project we use the following mixins.
+
+```SCSS
+@mixin input-default {
+  border: 0.1rem solid hsla(0, 0%, 0%, 0.15);
+  border-width: .1rem;
+}
+@mixin input-hover {
+  border: 0.1rem solid hsla(0, 0%, 0%, 1);
+  &::placeholder {
+    opacity: .1;
+    transition: 1s;
+  }
+}
+@mixin space-between {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+```
+Mixins are included into the current context using the `@include` at-rule, `@include <name>` or @include <name>(<arguments...>), with the name of the mixin being included. Since we haven't used the argument part in our project. I won't be explaining that in details, but what an argument is, is basically a variable inside the mixin that can be changed for each individual element. 
+
+```SCSS
+input {
+  &:not(input[type="range"], input[type="submit"], input[type="button"]) {
+    @include input-default();
+    border-radius: 0.5rem;
+    height: 3.5rem;
+    padding: $select_padding;
+    will-change: border;
+    transition: 0.3s;
+    &:hover,
+    :focus {
+      @include input-hover();
+    }
+  }
+}
+```
 
 
