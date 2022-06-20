@@ -83,3 +83,8 @@ Because our browser only understands conventional CSS, we can't use Sass code an
 ```terminal
 sass stylesheet.scss stylesheet.css
 ```
+Congratulations, you have compiled your first Sass file. If Sass has successfully compiled your file without any issue. You will now see three files in that directory.
+
+* stylesheet.css
+* stylesheet.css.map
+* stylesheet.scss
