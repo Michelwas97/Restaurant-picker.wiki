@@ -99,11 +99,10 @@ sass --watch practice.scss practice.css
 ### Nesting
 ![](https://puzzleweb.ru/en/images/css/1_1.png)
 
-_I will be using CSS terminology to explain what is going on in the example below. _
+_I will be using CSS terminology to explain what is going on in the example below._
 
-Nesting is one of the greatest features provided by SASS. In the example below, you can see that we setup the styling and behavior of our buttons in one single rule. But after the last declaration you can see that something strange is happening. We didn't close our declarion block, but we started a new rule by using the `&` sign to select a couple of pseudo elements `&:not(.secondary)` and `&:hover:not(.secondary)`
+If you're not familiar with SASS you can see something strange happening after the last declaration `border: 0.075rem solid transparent;`. Instead of closing the declaration block, we start a new rule by using the `&` sign to select a couple of pseudo elements: `&:not(.secondary)` and `&:hover:not(.secondary)`. This principle is called nesting, and it's amazing. Because basically we created a scope like in Javascript. Inside this scope, which I previously referred to as a rule in CSS terminology, we can select everything associated with the parent element, including it's children. We can do this by using the `&` sign followed with a space and the child we want to select. for example `& div` 
 
-We start our declaration block by writing the code necessary to style the button. And in the same rule we declared the hover state and made an exception for secondary buttons. 
 
 ```SCSS
 button,
