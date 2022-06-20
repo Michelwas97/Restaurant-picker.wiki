@@ -97,7 +97,8 @@ sass --watch practice.scss practice.css
 
 ## Our project
 ### Nesting
-Nesting is one of the greatest features that SASS has to provide. In the example below, you can see that we setup the styling and behavior of our buttons in one single rule. We start our declaration block by writing the code necessary to style the button. And in the same rule we declare the hover state and made an exception for secondary buttons. 
+![](https://puzzleweb.ru/en/images/css/1_1.png)
+Nesting is one of the greatest features that SASS has to provide. In the example below, you can see that we setup the styling and behavior of our buttons in one single rule. We start our declaration block by writing the code necessary to style the button. And in the same rule we declared the hover state and made an exception for secondary buttons. 
 
 ```SCSS
 button,
