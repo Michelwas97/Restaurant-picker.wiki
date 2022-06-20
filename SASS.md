@@ -10,7 +10,9 @@ To install Sass as standalone application and without any external dependency, y
 
 ### Installing SASS with node.js and npm
 Installing Sass using NPM is easy! Simply type `npm install -g sass` and the package will be added to your project. 
-Using -g in your command will install sass as a global package, allowing you to use it with any project or directory on your machine in the future. However, if you do not want to install it globally and have previously made a practice project or directory for this. You can omit the -g parameter from the command.
+Using `-g` in your command will install sass as a global package, allowing you to use it with any project or directory on your machine in the future. However, if you do not want to install it globally and have previously made a practice project or directory for this. You can omit the `-g` parameter from the command.
+
+To check if the installation has been successful, just type `sass --version` in the command line. If Sass has been installed successfully, this command will display the current version of Sass on your machine.
 
 
 ## SCSS vs. SASS
