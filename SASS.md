@@ -101,7 +101,7 @@ sass --watch practice.scss practice.css
 
 _I will be using CSS terminology to explain what is going on in the example below._
 
-If you're not familiar with SASS you can see something strange happening after the last declaration `border: 0.075rem solid transparent;`. Instead of closing the declaration block, we start a new rule by using the `&` sign to select a couple of pseudo elements: `&:not(.secondary)` and `&:hover:not(.secondary)`. This principle is called nesting, and it's amazing. Because basically we created a scope like in Javascript. Inside this scope, which I previously referred to as a rule in CSS terminology, we can select everything associated with the parent element, including it's children. We can do this by using the `&` sign followed with a space and the child we want to select. for example `& div` 
+If you're not familiar with SASS you can see something strange happening after the last declaration `border: 0.075rem solid transparent;`. Instead of closing the declaration block, we start a new rule by using the `&` sign to select a couple of pseudo elements: `&:not(.secondary)` and `&:hover:not(.secondary)`. This principle is called nesting, and it's amazing! What we just did is, we basically created a scope just like in Javascript. Inside this scope, which I previously referred to as a rule in CSS terminology, we can select everything associated with the parent element, including it's children. We can do this by using the `&` sign followed by a space and the child we want to select. for example `& div` 
 
 
 ```SCSS
