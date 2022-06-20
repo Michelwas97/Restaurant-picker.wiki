@@ -94,3 +94,24 @@ Programming is all about saving time. If you don't want to keep running the sass
 ```terminal
 sass --watch practice.scss practice.css
 ```
+
+## Our project
+
+What I like most about Sass is the nesting feature. 
+
+```SCSS
+input {
+  &:not(input[type="range"], input[type="submit"], input[type="button"]) {
+    @include input-default();
+    border-radius: 0.5rem;
+    height: 3.5rem;
+    padding: $select_padding;
+    will-change: border;
+    transition: 0.3s;
+    &:hover,
+    :focus {
+      @include input-hover();
+    }
+  }
+}
+```
