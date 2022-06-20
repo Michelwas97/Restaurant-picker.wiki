@@ -96,8 +96,8 @@ sass --watch practice.scss practice.css
 ```
 
 ## Our project
-
-Using SCSS allows us to select child elements and pseudo elements in one CSS rule. In the example below you can see that we created a css rule that contains two other rules 
+### Nesting
+Nesting is one of the greatest features that SASS has to provide. In the example below, you can see that we setup the styling and behavior of our buttons in one single rule. We start our declaration block by writing the code necessary to style the button. And in the same rule we declare the hover state and made an exception for secondary buttons. 
 
 ```SCSS
 button,
@@ -120,7 +120,7 @@ input[type="button"],
   transition: 0.3s;
   border: 0.075rem solid transparent;
 
-  *:not(.secondary) {
+  &:not(.secondary) {
     background-color: $third_clr;
     color: $primary_clr;
   }
@@ -129,3 +129,4 @@ input[type="button"],
   }
 }
 ```
+
