@@ -9,6 +9,7 @@ While researching SASS I found that these words are being used interchangeably. 
 One is the original form, which is known as "indented syntax" or simply "SASS" for short. However, there is a new form that is more tightly geared to CSS standards and is known as sassy CSS (SCSS) – hence, SASS-style CSS. SCSS is the official syntax of SASS version 3. The most notable distinction is the use of parentheses and semicolons. I personally prefer this syntax, because it's more similar to regular CSS, which I'm already familiar with.  
 
 SASS
+
 ```sass
 /* SASS SYNTAX */
 nav
@@ -25,4 +26,22 @@ nav
     padding: 6px 12px
     text-decoration: none
 ```
+SCSS 
+```scss
+SCSS SYNTAX
+nav {
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
 
+  li { display: inline-block; }
+
+  a {
+    display: block;
+    padding: 6px 12px;
+    text-decoration: none;
+  }
+}
+```
