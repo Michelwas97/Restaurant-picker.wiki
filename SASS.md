@@ -88,3 +88,5 @@ Congratulations, you have compiled your first Sass file. If Sass has successfull
 * stylesheet.css
 * stylesheet.css.map
 * stylesheet.scss
+
+Programming is all about saving time. If you don't want to keep running the sass command after making changes to your source file. When you save your source Sass file, you may use the `-—watch` flag to instruct the Sass compiler to watch or monitor your source file for changes and re-compile your CSS automatically.
