@@ -3,18 +3,6 @@ Sass makes CSS a bit more _"programmable"_. Sass is a CSS extension that adds ne
 
 Sass is slightly different to CSS. You can't just start punching CSS parameters in your stylesheet. The shortcomings of SASS, which apply to almost any preprocessor, stem from the fact that the generated code must first be compiled. This is an additional phase in the development process. As a result, the process takes a little longer. Instead of making changes directly in the CSS file and seeing the results immediately on the website, changes in the design must first be translated into CSS. This permits errors to enter the system and makes troubleshooting more complex.
 
-## Getting started with SASS
-
-### Standalone install
-To install Sass as standalone application and without any external dependency, you will have to download Sass package as .zip or .tar from [official GitHub](https://github.com/sass/dart-sass/releases/latest) account and add it to your path. Here is how you can [add a package or executable to path of your OS](https://katiek2.github.io/path-doc/). Since we're in a team we won't be using this method. We will be using the command line to install and use Sass. 
-
-### Installing SASS with node.js and npm
-Installing Sass using NPM is easy! Simply type `npm install -g sass` and the package will be added to your project. 
-Using `-g` in your command will install sass as a global package, allowing you to use it with any project or directory on your machine in the future. However, if you do not want to install it globally and have previously made a practice project or directory for this. You can omit the `-g` parameter from the command.
-
-To check if the installation has been successful, just type `sass --version` in the command line. If Sass has been installed successfully, this command will display the current version of Sass on your machine.
-
-
 ## SCSS vs. SASS
 While researching SASS I found that these words are being used interchangeably. After researching I discovered that they mean the same thing.. but not really. SASS can be used in not one, but two different syntaxes: 
 
@@ -72,3 +60,16 @@ nav a {
   text-decoration: none;
 }
 ```
+
+
+## Getting started with SASS
+
+### Standalone install
+To install Sass as standalone application and without any external dependency, you will have to download Sass package as .zip or .tar from [official GitHub](https://github.com/sass/dart-sass/releases/latest) account and add it to your path. Here is how you can [add a package or executable to path of your OS](https://katiek2.github.io/path-doc/). Since we're in a team we won't be using this method. We will be using the command line to install and use Sass. 
+
+### Installing SASS with node.js and npm
+Installing Sass using NPM is easy! Simply type `npm install -g sass` and the package will be added to your project. 
+Using `-g` in your command will install sass as a global package, allowing you to use it with any project or directory on your machine in the future. However, if you do not want to install it globally and have previously made a practice project or directory for this. You can omit the `-g` parameter from the command.
+
+To check if the installation has been successful, just type `sass --version` in the command line. If Sass has been installed successfully, this command will display the current version of Sass on your machine.
+
