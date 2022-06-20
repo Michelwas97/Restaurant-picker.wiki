@@ -97,21 +97,35 @@ sass --watch practice.scss practice.css
 
 ## Our project
 
-What I like most about Sass is the nesting feature. 
+Using SCSS allows us to select child elements and pseudo elements in one CSS rule. In the example below you can see that we created a css rule that contains two other rules 
 
 ```SCSS
-input {
-  &:not(input[type="range"], input[type="submit"], input[type="button"]) {
-    @include input-default();
-    border-radius: 0.5rem;
-    height: 3.5rem;
-    padding: $select_padding;
-    will-change: border;
-    transition: 0.3s;
-    &:hover,
-    :focus {
-      @include input-hover();
-    }
+button,
+input[type="submit"],
+input[type="button"],
+.link-button {
+  will-change: auto;
+  all: initial;
+  cursor: pointer;
+  font-family: inter, Helvetica, Arial, sans-serif;
+  font-weight: 400;
+  font-size: 90%;
+  display: grid;
+  align-items: center;
+  text-align: center;
+  border-radius: $radius_md;
+  background-color: $primary_clr;
+  color: $base_clr;
+  height: 3.5rem;
+  transition: 0.3s;
+  border: 0.075rem solid transparent;
+
+  *:not(.secondary) {
+    background-color: $third_clr;
+    color: $primary_clr;
+  }
+  &:hover:not(.secondary) {
+    background-color: $primary_clr--hover;
   }
 }
 ```
