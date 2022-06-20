@@ -26,9 +26,10 @@ nav
     padding: 6px 12px
     text-decoration: none
 ```
+
 SCSS 
 ```scss
-SCSS SYNTAX
+/* SCSS SYNTAX */
 nav {
   ul {
     margin: 0;
@@ -44,4 +45,24 @@ nav {
     text-decoration: none;
   }
 }
+```
+
+CSS
+```css
+/* CSS */
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+nav li {
+  display: inline-block;
+}
+nav a {
+  display: block;
+  padding: 6px 12px;
+  text-decoration: none;
+}
+
+
 ```
